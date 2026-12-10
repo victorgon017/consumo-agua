@@ -25,3 +25,6 @@ Com esses dados o programa classificará o consumo do usuário em quatro categor
 3- Consumo moderado, dentro do padrão residencial.
 4- Consumo excessivo, adote medidas de economia e verifique vazamentos.
 
+## 🎓 Contexto acadêmico
+
+Projeto acadêmico desenvolvido como parte de atividades de formação em Desenvolvimento de Sistemas, com o objetivo de aplicar conhecimentos de programação, estruturas condicionais e processamento de dados.
